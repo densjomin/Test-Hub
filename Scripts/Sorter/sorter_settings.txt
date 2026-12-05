@@ -1,0 +1,10 @@
+﻿# Настройки сортировщика. Меняй только то, что после знака =
+# Файл проекта (.uproject) — впишется сам при установке:
+PROJECT_FILE=
+NOTES_FOLDER=
+ACTIVE_PROJECT=
+PLAIN_NOTES=0
+DOWNLOADS_FOLDER=
+# Берутся только файлы с этой приставкой (LUBITEL_Door.h, LUBITEL_Что.zip):
+FILE_PREFIX=LUBITEL
+PYTHON=
